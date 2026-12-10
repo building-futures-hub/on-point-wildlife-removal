@@ -24,7 +24,14 @@ export default {
     if (/^\/(wp-admin|wp-content|wp-includes|wp-login\.php|xmlrpc\.php|feed)(\/|$)/i.test(url.pathname)) {
       return Response.redirect(new URL('/', url.origin).toString(), 301);
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    // Keep the workers.dev preview out of search results; only the real domain should be indexed.
+    if (url.hostname.endsWith('.workers.dev')) {
+      const out = new Response(res.body, res);
+      out.headers.set('X-Robots-Tag', 'noindex, nofollow');
+      return out;
+    }
+    return res;
   },
 };
 

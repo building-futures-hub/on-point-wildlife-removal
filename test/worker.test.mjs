@@ -11,7 +11,8 @@ let r = await call('/rat-removal-attic-melbourne-fl/');
 assert.equal(r.status, 301); assert.ok(r.headers.get('location').endsWith(REDIRECTS['/rat-removal-attic-melbourne-fl']));
 
 r = await call('/wp-login.php'); assert.equal(r.status, 301);
-r = await call('/rat-removal/'); assert.equal(r.status, 200);
+r = await call('/rat-removal/'); assert.equal(r.status, 200); assert.equal(r.headers.get('x-robots-tag'), null);
+r = await worker.fetch(new Request('https://x.example.workers.dev/rat-removal/'), { ASSETS: assets }); assert.equal(r.headers.get('x-robots-tag'), 'noindex, nofollow');
 
 r = await call('/api/lead', { method: 'GET' }); assert.equal(r.status, 405);
 r = await call('/api/lead', { method: 'POST', headers: J, body: form({ name: '', phone: '12' }) });
