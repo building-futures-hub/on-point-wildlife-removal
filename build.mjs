@@ -89,7 +89,7 @@ fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisall
 
 console.log(`Built ${built.length} pages into dist/ (build ${buildId}).`);
 if (!logoFile) console.log('Note: no logo in src/images yet; the header shows the business name as text.');
-if (!fs.existsSync(path.join(SRC, 'images', 'van-outside-office.jpg'))) console.log('Note: src/images/van-outside-office.jpg is missing; hero backgrounds fall back to navy.');
+if (!fs.existsSync(path.join(SRC, 'images', 'team-fleet.jpg'))) console.log('Note: src/images/team-fleet.jpg is missing; hero backgrounds fall back to navy.');
 if (missing.size) {
   console.log(`Links to pages not built yet (${missing.size}):`);
   for (const [href, from] of [...missing].sort()) console.log(`  ${href}  <- ${from.size} page(s)`);

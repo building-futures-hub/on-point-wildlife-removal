@@ -10,7 +10,8 @@ EXTRA_CSS = r"""
 .site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .site-header .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
 .logo{display:flex;align-items:center;text-decoration:none;color:var(--navy);font-family:'Oswald',sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em}
-.logo img{height:48px;width:auto}
+.logo img{height:58px;width:auto}
+@media (max-width:760px){.logo img{height:48px}}
 .nav{display:flex;align-items:center;gap:22px}
 .nav > ul{list-style:none;display:flex;gap:20px;align-items:center}
 .nav a{color:var(--navy);text-decoration:none;font-family:'Oswald',sans-serif;font-weight:500;font-size:16px;letter-spacing:.02em}
@@ -65,4 +66,7 @@ EXTRA_CSS = r"""
 .simple h1{font-size:36px;margin-bottom:12px}
 .simple ul{margin:0 0 18px 20px}
 .simple li{margin-bottom:6px}
+@media (max-width:760px){
+  .hero{background:linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 60%, rgba(27,42,74,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
+}
 """

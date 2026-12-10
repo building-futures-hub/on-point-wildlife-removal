@@ -1,7 +1,7 @@
-Add these real photos before launch (never AI-generated or stock):
+# Site images
 
-- on-point-logo.png  (the oval logo; the header switches from text to the logo automatically)
-- van-outside-office.jpg  (the On Point van photo used as the hero background)
-- favicon.png
+- on-point-logo.png: header logo ("On Point Wildlife Removal & Restoration" lockup, from Brian, Dec 2026)
+- team-fleet.jpg / team-fleet-960.jpg: real photo of the On Point crew and vans at the office, used as the hero and closing CTA background
+- favicon.png / apple-touch-icon.png: raccoon head cropped from the square logo
 
-Both images currently live on the WordPress site in wp-content/uploads.
+Do not add AI-generated images here presented as real job photos.

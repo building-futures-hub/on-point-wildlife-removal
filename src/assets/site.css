@@ -30,7 +30,7 @@
     position:relative;color:#fff;padding:56px 0 60px;
     background:
       linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 45%, rgba(27,42,74,.62) 100%),
-      url('/images/van-outside-office.jpg') center 35%/cover no-repeat;
+      url('/images/team-fleet.jpg') center 35%/cover no-repeat;
   }
   .hero .wrap{display:grid;grid-template-columns:1.15fr .95fr;gap:44px;align-items:start}
   .hero h1{color:#fff;font-size:38px;margin-bottom:6px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
@@ -90,7 +90,7 @@
   .faq details[open] summary::after{content:"–"}
   .faq .a{padding:0 18px 15px;font-size:15px;color:var(--muted)}
 
-  .cta-final{background:linear-gradient(100deg, rgba(19,32,58,.94), rgba(27,42,74,.88)),url('/images/van-outside-office.jpg') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
+  .cta-final{background:linear-gradient(100deg, rgba(19,32,58,.94), rgba(27,42,74,.88)),url('/images/team-fleet.jpg') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
   .cta-final h2{color:#fff;font-size:32px}
   .cta-final p{color:#D5DDEC;max-width:62ch;margin:0 auto 22px}
 
@@ -137,7 +137,8 @@
 .site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .site-header .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
 .logo{display:flex;align-items:center;text-decoration:none;color:var(--navy);font-family:'Oswald',sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em}
-.logo img{height:48px;width:auto}
+.logo img{height:58px;width:auto}
+@media (max-width:760px){.logo img{height:48px}}
 .nav{display:flex;align-items:center;gap:22px}
 .nav > ul{list-style:none;display:flex;gap:20px;align-items:center}
 .nav a{color:var(--navy);text-decoration:none;font-family:'Oswald',sans-serif;font-weight:500;font-size:16px;letter-spacing:.02em}
@@ -192,3 +193,6 @@
 .simple h1{font-size:36px;margin-bottom:12px}
 .simple ul{margin:0 0 18px 20px}
 .simple li{margin-bottom:6px}
+@media (max-width:760px){
+  .hero{background:linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 60%, rgba(27,42,74,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
+}
