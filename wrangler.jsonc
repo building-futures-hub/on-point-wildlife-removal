@@ -1,8 +1,8 @@
 {
-  // Cloudflare Worker "onpoint-wildlife" (Workers Builds, connected to GitHub main).
+  // Cloudflare Worker "on-point-wildlife-removal" (Workers Builds, connected to GitHub main).
   // Wrangler runs build.command before every deploy, so dist/ is rebuilt each push.
   // Secret (set once in the dashboard or with `npx wrangler secret put LEAD_WEBHOOK_URL`): LEAD_WEBHOOK_URL
-  "name": "onpoint-wildlife",
+  "name": "on-point-wildlife-removal",
   "main": "worker/index.js",
   "compatibility_date": "2025-09-01",
   "build": { "command": "node build.mjs" },

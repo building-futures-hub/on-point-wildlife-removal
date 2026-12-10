@@ -1,6 +1,6 @@
 # On Point Wildlife Removal website (onpointwildlife.com)
 
-Static site served by the Cloudflare Worker "onpoint-wildlife" (static assets + /api/lead), meant to auto-deploy from GitHub `main` via Workers Builds. Same pattern as the Stomp Pest Control site: shared header and footer, one build command, no runtime dependencies.
+Static site served by the Cloudflare Worker "on-point-wildlife-removal" (static assets + /api/lead), meant to auto-deploy from GitHub `main` via Workers Builds. Same pattern as the Stomp Pest Control site: shared header and footer, one build command, no runtime dependencies.
 
 Governance: Universal Content Foundation, Home Services Overlay, Service Area Page Standard, and the **On Point Wildlife Removal - Client Brand Profile** (Google Doc, v1.1). Facts on these pages come from the brand profile. Anything unconfirmed stays off the site.
 
