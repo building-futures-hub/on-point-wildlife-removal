@@ -196,10 +196,12 @@
 @media (max-width:760px){
   .hero{background:linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 60%, rgba(27,42,74,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
 }
-.owner-grid{display:grid;grid-template-columns:480px 1fr;gap:40px;align-items:center}
-.owner-grid img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(19,32,58,.18)}
+.owner-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:end}
+.owner{padding-bottom:0}
+.owner-grid img{width:100%;height:auto;display:block}
+.owner-grid > div{padding-bottom:56px}
 .owner .eyebrow{color:#E87722;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;margin:0 0 6px}
 .owner h2{margin-top:0}
 .owner ul{margin:0 0 0 20px}
 .owner li{margin-bottom:6px}
-@media (max-width:760px){.owner-grid{grid-template-columns:1fr;gap:22px}}
+@media (max-width:760px){.owner-grid{grid-template-columns:1fr;gap:22px}.owner-grid img{max-width:260px;margin:0 auto}.owner-grid > div{padding-bottom:4px}.owner-grid img{order:2}}
