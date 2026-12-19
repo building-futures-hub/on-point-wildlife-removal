@@ -1,5 +1,6 @@
 import os, html
 from tpl import *
+import area_map
 
 OUT = "../.gen"
 os.makedirs(OUT, exist_ok=True)
@@ -196,37 +197,8 @@ def service_area():
     b += hero("Our Service Area: Brevard &amp; Indian River County, FL",
               "Find your city — then call the number for your county",
               answer, ["Single-family home", "Condo or townhome", "Rental property", "Commercial"])
+    b += area_map.section(SA, BREV, IRC, PHONE, TEL, IRC_PHONE, IRC_TEL)
     b += f'''
-<section class="block" id="counties">
-  <div class="wrap">
-    <h2>Choose Your County</h2>
-    <div class="countycards">
-      <div class="countycard">
-        <h3>Brevard County</h3>
-        <p class="phone"><a href="tel:{TEL}">{PHONE}</a></p>
-        <p>Our home county. The office is in Melbourne, and we work from Port St. John and Cape Canaveral south through the rural towns of Grant-Valkaria and Malabar, on the mainland and across the barrier island.</p>
-        <ul>
-          <li>Melbourne</li><li>Palm Bay</li><li>West Melbourne</li><li>Melbourne Village</li>
-          <li>Viera</li><li>Suntree</li><li>Port St. John</li><li>Rockledge</li><li>Palm Shores</li>
-          <li>Merritt Island</li><li>Cape Canaveral</li><li>Cocoa Beach</li>
-          <li>Satellite Beach</li><li>Indian Harbour Beach</li><li>Indialantic</li>
-          <li>Grant-Valkaria</li><li>Malabar</li>
-        </ul>
-        <a class="btn" href="{BREV}">Brevard County Service Area</a>
-      </div>
-      <div class="countycard">
-        <h3>Indian River County</h3>
-        <p class="phone"><a href="tel:{IRC_TEL}">{IRC_PHONE}</a></p>
-        <p>South of the county line, we serve the Treasure Coast communities of Indian River County, from the riverfront city of Sebastian to Vero Beach and the agricultural town of Fellsmere.</p>
-        <ul>
-          <li>Vero Beach</li><li>Sebastian</li><li>Fellsmere</li>
-        </ul>
-        <a class="btn" href="{IRC}">Indian River County Service Area</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="block alt" id="what-we-do">
   <div class="wrap split nophoto">
     <div>
