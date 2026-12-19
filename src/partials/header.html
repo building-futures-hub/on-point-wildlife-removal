@@ -1,29 +1,79 @@
+<div class="topbar">
+  <div class="wrap">
+    <ul class="topbar-facts">
+      <li>24/7 emergency service</li>
+      <li>FWC Licensed Wildlife Operator LW262514</li>
+      <li>NWCOA Member</li>
+      <li>BBB A+ Accredited</li>
+    </ul>
+    <p class="topbar-contact"><a href="tel:{{phoneTel}}">{{phoneDisplay}}</a><span>{{street}}, {{cityStateZip}}</span></p>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap bar">
     <a class="logo" href="/">{{logoHtml}}</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul>
+        <li><a href="/">Home</a></li>
         <li class="has-sub">
           <button type="button" aria-expanded="false">Services</button>
-          <ul class="subnav">
-            <li><a href="/attic-wildlife-removal/">Attic Wildlife Removal</a></li>
-            <li><a href="/rat-removal/">Rat Removal</a></li>
-            <li><a href="/raccoon-removal/">Raccoon Removal</a></li>
-            <li><a href="/squirrel-removal/">Squirrel Removal</a></li>
-            <li><a href="/bat-removal/">Bat Removal</a></li>
-            <li><a href="/attic-restoration/">Attic Restoration</a></li>
-          </ul>
+          <div class="subnav mega">
+            <div>
+              <p class="mega-h">Animals in the house</p>
+              <ul>
+                <li><a href="/rat-removal/">Rat Removal</a></li>
+                <li><a href="/raccoon-removal/">Raccoon Removal</a></li>
+                <li><a href="/squirrel-removal/">Squirrel Removal</a></li>
+                <li><a href="/bat-removal/">Bat Removal</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="mega-h">Attics</p>
+              <ul>
+                <li><a href="/attic-wildlife-removal/">Attic Wildlife Removal</a></li>
+                <li><a href="/attic-restoration/">Attic Restoration</a></li>
+              </ul>
+            </div>
+          </div>
         </li>
         <li class="has-sub">
-          <button type="button" aria-expanded="false">Service Area</button>
-          <ul class="subnav">
-            <li><a href="/service-area/">All Service Areas</a></li>
-            <li><a href="/service-area/brevard-county/">Brevard County</a></li>
-            <li><a href="/service-area/indian-river-county/">Indian River County</a></li>
-          </ul>
+          <button type="button" aria-expanded="false">Service Areas</button>
+          <div class="subnav mega mega-wide">
+            <div>
+              <p class="mega-h">Brevard mainland</p>
+              <ul>
+                <li><a href="/service-area/west-melbourne/">West Melbourne</a></li>
+                <li><a href="/service-area/melbourne-village/">Melbourne Village</a></li>
+                <li><a href="/service-area/suntree/">Suntree</a></li>
+                <li><a href="/service-area/port-st-john/">Port St. John</a></li>
+                <li><a href="/service-area/palm-shores/">Palm Shores</a></li>
+                <li><a href="/service-area/malabar/">Malabar</a></li>
+                <li><a href="/service-area/grant-valkaria/">Grant-Valkaria</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="mega-h">Beachside &amp; islands</p>
+              <ul>
+                <li><a href="/service-area/merritt-island/">Merritt Island</a></li>
+                <li><a href="/service-area/cape-canaveral/">Cape Canaveral</a></li>
+                <li><a href="/service-area/satellite-beach/">Satellite Beach</a></li>
+                <li><a href="/service-area/indian-harbour-beach/">Indian Harbour Beach</a></li>
+                <li><a href="/service-area/indialantic/">Indialantic</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="mega-h">By county</p>
+              <ul>
+                <li><a href="/service-area/brevard-county/">Brevard County</a></li>
+                <li><a href="/service-area/indian-river-county/">Indian River County</a></li>
+              </ul>
+            </div>
+            <p class="mega-foot"><a href="/service-area/">All service areas →</a><span>Mobile service from Melbourne, Port St. John to Vero Beach.</span></p>
+          </div>
         </li>
-        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
       <a class="btn header-call" href="tel:{{phoneTel}}">Call {{phoneDisplay}}</a>
     </nav>

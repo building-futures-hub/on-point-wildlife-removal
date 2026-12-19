@@ -1,44 +1,65 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <h2>{{name}}</h2>
-        <p>{{street}}<br>{{cityStateZip}}</p>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="/">{{logoHtml}}</a>
+        <p>Humane wildlife removal, exclusion and attic restoration for homes and businesses in Brevard and Indian River counties. Locally owned since 2015.</p>
+      </div>
+      <div class="foot-contact">
         <p>Melbourne: <a href="tel:{{phoneTel}}">{{phoneDisplay}}</a><br>Indian River County: <a href="tel:{{ircPhoneTel}}">{{ircPhoneDisplay}}</a></p>
-        <p>{{license}}</p>
+        <p>{{street}}<br>{{cityStateZip}}</p>
+        <p><span class="emergency">24/7 emergency service</span><br>Office {{officeHours1}} · {{officeHours2}}</p>
       </div>
-      <div class="hours">
-        <h2>Hours</h2>
-        <p><strong>Office</strong><br>{{officeHours1}}<br>{{officeHours2}}<br>Sat &amp; Sun closed</p>
-        <p class="emergency">{{emergencyLine}}</p>
-      </div>
+    </div>
+    <div class="cols">
       <div>
         <h2>Services</h2>
         <ul>
-          <li><a href="/attic-wildlife-removal/">Attic Wildlife Removal</a></li>
           <li><a href="/rat-removal/">Rat Removal</a></li>
           <li><a href="/raccoon-removal/">Raccoon Removal</a></li>
           <li><a href="/squirrel-removal/">Squirrel Removal</a></li>
           <li><a href="/bat-removal/">Bat Removal</a></li>
+          <li><a href="/attic-wildlife-removal/">Attic Wildlife Removal</a></li>
           <li><a href="/attic-restoration/">Attic Restoration</a></li>
         </ul>
       </div>
       <div>
-        <h2>Service Area</h2>
+        <h2>Service Areas</h2>
         <ul>
           <li><a href="/service-area/brevard-county/">Brevard County</a></li>
           <li><a href="/service-area/indian-river-county/">Indian River County</a></li>
+          <li><a href="/service-area/merritt-island/">Merritt Island</a></li>
+          <li><a href="/service-area/west-melbourne/">West Melbourne</a></li>
+          <li><a href="/service-area/satellite-beach/">Satellite Beach</a></li>
+          <li><a href="/service-area/suntree/">Suntree</a></li>
           <li><a href="/service-area/">All service areas</a></li>
         </ul>
       </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About Jerry</a></li>
+          <li><a href="/#team">Meet the Team</a></li>
+          <li><a href="/#reviews">Reviews</a></li>
+          <li><a href="/pricing/">How Pricing Works</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+        <p class="foot-lic">{{license}}<br>NWCOA member · BBB A+</p>
+      </div>
+      <div>
+        <h2>Find us on Google</h2>
+        <iframe class="foot-map" title="Map of On Point Wildlife Removal, Melbourne, FL" loading="lazy" src="https://maps.google.com/maps?q=On+Point+Wildlife+Removal+4250+Dow+Road+Melbourne+FL&amp;z=10&amp;output=embed"></iframe>
+        <p><a href="https://www.google.com/maps/search/On+Point+Wildlife+Removal+Melbourne+FL">See On Point Wildlife Removal on Google Maps</a></p>
+      </div>
     </div>
     <div class="legal">
-      <span>&copy; {{year}} {{name}}. NWCOA member · BBB A+</span>
+      <span>&copy; {{year}} {{name}}. All rights reserved.</span>
       <span>Website by <a href="https://buildingfuturesai.com/">Building Futures LLC</a></span>
     </div>
   </div>
 </footer>
+<a class="callbar" href="tel:{{phoneTel}}">Call Now {{phoneDisplay}}</a>
 <script src="/assets/site.js?v={{buildId}}" defer></script>
 </body>
 </html>
