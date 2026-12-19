@@ -37,9 +37,9 @@ The first-batch pages (Melbourne, Palm Bay, Viera, Rockledge, Cocoa Beach, Vero 
 
 ## Before launch
 
-1. Home page: drafted (modeled on the live WordPress home page). Still needed:
-   - Team photos in src/images/team/: mariena.jpg, mike.jpg, john.jpg, sean.jpg, cristian.jpg, roel.jpg, zach.jpg, chase.jpg, chris.jpg (from the WP media library; Jerry uses jerry-fine-headshot.jpg).
-   - Confirm with Jerry: the 0% financing offer (left off until confirmed) and the "As Seen On" outlets (left off until identified).
+1. Home page: built to mirror the live WordPress home page (header and footer excepted; those get their own redesign). Images are in src/images/home/ and src/images/team/.
+   - Jerry confirmed (Dec 2026): keep the 0% financing banner and the Angie's List 2019 badge.
+   - Still open: a current crew photo for the top section (it uses the crop of Jerry and the van), and where "Know More" and "Get in touch" should point once /about/ and /contact/ exist.
 2. Images: logo, van photo, favicon into src/images.
 3. Legacy redirect map in worker/index.js (REDIRECTS).
 4. LEAD_WEBHOOK_URL secret.
