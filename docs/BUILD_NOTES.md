@@ -37,7 +37,9 @@ The first-batch pages (Melbourne, Palm Bay, Viera, Rockledge, Cocoa Beach, Vero 
 
 ## Before launch
 
-1. Real home page (home.html is a noindex staging list).
+1. Home page: drafted (modeled on the live WordPress home page). Still needed:
+   - Team photos in src/images/team/: mariena.jpg, mike.jpg, john.jpg, sean.jpg, cristian.jpg, roel.jpg, zach.jpg, chase.jpg, chris.jpg (from the WP media library; Jerry uses jerry-fine-headshot.jpg).
+   - Confirm with Jerry: the 0% financing offer (left off until confirmed) and the "As Seen On" outlets (left off until identified).
 2. Images: logo, van photo, favicon into src/images.
 3. Legacy redirect map in worker/index.js (REDIRECTS).
 4. LEAD_WEBHOOK_URL secret.
