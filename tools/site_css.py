@@ -105,7 +105,7 @@ EXTRA_CSS = r"""
   .hero{background:linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 60%, rgba(27,42,74,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
 }
 .owner-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:end}
-.owner{padding-bottom:0}
+section.block.owner{padding-bottom:0}
 .owner-grid img{width:100%;height:auto;display:block}
 .owner-grid > div{padding-bottom:56px}
 .owner .eyebrow{color:#E87722;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;margin:0 0 6px}
