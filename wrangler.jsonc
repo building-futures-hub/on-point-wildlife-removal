@@ -1,11 +1,11 @@
 {
   // Cloudflare Worker "on-point-wildlife-removal" (Workers Builds, connected to GitHub main).
-  // Wrangler runs build.command before every deploy, so dist/ is rebuilt each push.
+  // Wrangler runs build.command before every deploy: tools/make_pages.py regenerates src/pages and site.css from tools/, then build.mjs builds dist/.
   // Secret (set once in the dashboard or with `npx wrangler secret put LEAD_WEBHOOK_URL`): LEAD_WEBHOOK_URL
   "name": "on-point-wildlife-removal",
   "main": "worker/index.js",
   "compatibility_date": "2025-09-01",
-  "build": { "command": "node build.mjs" },
+  "build": { "command": "python3 tools/make_pages.py && node build.mjs" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
