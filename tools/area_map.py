@@ -71,10 +71,10 @@ def svg(base):
         tx = x + 8 if side == "r" else x - 8
         anchor = "start" if side == "r" else "end"
         label = f'<text class="m-town" x="{tx}" y="{y + 4 + dy}" text-anchor="{anchor}">{name}</text>'
-        dot = f'<circle cx="{x}" cy="{y}" r="4" fill="#E87722" stroke="#fff" stroke-width="1.5"/>'
+        dot = f'<circle cx="{x}" cy="{y}" r="4" fill="#F37024" stroke="#fff" stroke-width="1.5"/>'
         out.append(f'<a href="{base}{slug}/">{dot}{label}</a>' if slug else dot + label)
-    out += [f'<circle cx="{ox}" cy="{oy}" r="7" fill="#1B2A4A" stroke="#fff" stroke-width="2"/>',
-            f'<circle cx="{ox}" cy="{oy}" r="12" fill="none" stroke="#1B2A4A" stroke-width="1.5"/>',
+    out += [f'<circle cx="{ox}" cy="{oy}" r="7" fill="#04529D" stroke="#fff" stroke-width="2"/>',
+            f'<circle cx="{ox}" cy="{oy}" r="12" fill="none" stroke="#04529D" stroke-width="1.5"/>',
             f'<text class="m-office" x="{ox - 18}" y="{oy + 4}" text-anchor="end">Our office</text>',
             '</svg>']
     return "\n".join(out)

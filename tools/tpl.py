@@ -11,22 +11,22 @@ VAN = "https://onpointwildlife.com/wp-content/uploads/2024/04/van-outside-the-of
 
 CSS = r"""
   :root{
-    --navy:#1B2A4A; --navy-deep:#13203A; --orange:#E87722; --orange-dark:#C9631A;
+    --navy:#04529D; --navy-deep:#033A70; --orange:#F37024; --orange-dark:#C2500B;
     --ink:#2A3346; --muted:#5E6A82; --line:#E4E7EE; --bg:#FFFFFF; --bg-alt:#F5F7FA;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{font-family:'Roboto',sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:var(--bg)}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:var(--bg)}
   img{max-width:100%;height:auto;display:block}
   a{color:var(--orange-dark)}
   a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
   .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-  h1,h2,h3{font-family:'Oswald',sans-serif;color:var(--navy);line-height:1.2}
+  h1,h2,h3{font-family:'Poppins',sans-serif;color:var(--navy);line-height:1.2}
   h2{font-size:30px;margin-bottom:14px}
   h3{font-size:21px;margin-bottom:10px}
   p{margin-bottom:14px}
-  .btn{display:inline-block;background:var(--orange);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;letter-spacing:.03em;text-transform:uppercase;padding:13px 26px;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+  .btn{display:inline-block;background:var(--orange);color:#fff;font-family:'Poppins',sans-serif;font-weight:600;font-size:16.5px;padding:13px 26px;border-radius:50px;text-decoration:none;border:none;cursor:pointer}
   .btn:hover{background:var(--orange-dark)}
   .btn.ghost{background:transparent;border:2px solid #fff;color:#fff}
 
@@ -40,26 +40,26 @@ CSS = r"""
   .hero{
     position:relative;color:#fff;padding:56px 0 60px;
     background:
-      linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 45%, rgba(27,42,74,.62) 100%),
+      linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 45%, rgba(4,82,157,.62) 100%),
       url('__VAN__') center 35%/cover no-repeat;
   }
   .hero .wrap{display:grid;grid-template-columns:1.15fr .95fr;gap:44px;align-items:start}
   .hero h1{color:#fff;font-size:38px;margin-bottom:6px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
-  .hero .sub{color:#F5CFA6;font-family:'Oswald',sans-serif;font-size:19px;font-weight:500;margin-bottom:16px}
-  .answer{background:rgba(19,32,58,.55);backdrop-filter:blur(2px);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;padding:16px 18px;margin-bottom:20px;font-size:16.5px;line-height:1.6}
+  .hero .sub{color:#F5CFA6;font-family:'Poppins',sans-serif;font-size:19px;font-weight:500;margin-bottom:16px}
+  .answer{background:rgba(3,58,112,.55);backdrop-filter:blur(2px);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;padding:16px 18px;margin-bottom:20px;font-size:16.5px;line-height:1.6}
   .answer strong{color:#FFD9B3}
   .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
   .hero-contact{font-size:14.5px;color:#D5DDEC;display:grid;gap:5px}
   .hero-contact a{color:#fff;font-weight:700;text-decoration:none}
   .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;list-style:none}
-  .trust li{background:rgba(19,32,58,.6);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:5px 14px;font-size:12.5px;font-weight:500;letter-spacing:.02em}
+  .trust li{background:rgba(3,58,112,.6);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:5px 14px;font-size:12.5px;font-weight:500;letter-spacing:.02em}
 
   .formcard{background:#fff;border-radius:12px;padding:24px 24px 26px;color:var(--ink);box-shadow:0 14px 34px rgba(0,0,0,.35)}
   .formcard h2{font-size:22px;margin-bottom:4px}
   .formcard .fnote{font-size:13px;color:var(--muted);margin-bottom:14px}
   .formcard label{display:block;font-size:13px;font-weight:700;color:var(--navy);margin:11px 0 4px}
   .formcard label .req{color:var(--orange-dark)}
-  .formcard input,.formcard select,.formcard textarea{width:100%;border:1.5px solid #B9C1D0;border-radius:6px;padding:10px 12px;font-size:15px;font-family:'Roboto',sans-serif;background:#fff}
+  .formcard input,.formcard select,.formcard textarea{width:100%;border:1.5px solid #B9C1D0;border-radius:6px;padding:10px 12px;font-size:15px;font-family:'Poppins',sans-serif;background:#fff}
   .frow{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
   .formcard .btn{width:100%;margin-top:16px}
   .after{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
@@ -69,15 +69,15 @@ CSS = r"""
   .lede{max-width:76ch}
 
   .split{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
-  .split figure{border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(19,32,58,.12)}
+  .split figure{border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(3,58,112,.12)}
   .split figcaption{font-size:12.5px;color:var(--muted);padding:8px 4px 0}
   .split.nophoto{grid-template-columns:1fr}
   .split.nophoto .lede,.split.nophoto p{max-width:82ch}
 
   .svcgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .svcgrid a{display:block;background:var(--navy);color:#fff;text-decoration:none;text-align:center;font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;padding:24px 14px;border-radius:10px;border-bottom:4px solid var(--orange)}
+  .svcgrid a{display:block;background:var(--navy);color:#fff;text-decoration:none;text-align:center;font-family:'Poppins',sans-serif;font-size:17px;font-weight:600;padding:24px 14px;border-radius:10px;border-bottom:4px solid var(--orange)}
   .svcgrid a:hover{background:var(--navy-deep)}
-  .svcgrid span{display:block;font-family:'Roboto',sans-serif;font-size:12px;font-weight:400;color:#C9D3E6;margin-top:5px}
+  .svcgrid span{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:400;color:#C9D3E6;margin-top:5px}
 
   .hoods{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   .hoods li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:6px;padding:10px 14px;font-size:14.5px}
@@ -90,23 +90,23 @@ CSS = r"""
 
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
   .step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:10px;padding:20px 18px;text-align:center}
-  .step::before{counter-increment:step;content:counter(step);display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+  .step::before{counter-increment:step;content:counter(step);display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
   .step p{font-size:14.5px;margin:0;color:var(--muted)}
-  .step strong{display:block;color:var(--navy);font-family:'Oswald',sans-serif;font-size:16px;margin-bottom:4px}
+  .step strong{display:block;color:var(--navy);font-family:'Poppins',sans-serif;font-size:16px;margin-bottom:4px}
 
   .faq details{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:10px;overflow:hidden}
-  .faq summary{cursor:pointer;padding:15px 18px;font-family:'Oswald',sans-serif;font-weight:600;font-size:16.5px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+  .faq summary{cursor:pointer;padding:15px 18px;font-family:'Poppins',sans-serif;font-weight:600;font-size:16.5px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
   .faq summary::-webkit-details-marker{display:none}
   .faq summary::after{content:"+";color:var(--orange);font-size:22px;line-height:1}
   .faq details[open] summary::after{content:"–"}
   .faq .a{padding:0 18px 15px;font-size:15px;color:var(--muted)}
 
-  .cta-final{background:linear-gradient(100deg, rgba(19,32,58,.94), rgba(27,42,74,.88)),url('__VAN__') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
+  .cta-final{background:linear-gradient(100deg, rgba(3,58,112,.94), rgba(4,82,157,.88)),url('__VAN__') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
   .cta-final h2{color:#fff;font-size:32px}
   .cta-final p{color:#D5DDEC;max-width:62ch;margin:0 auto 22px}
 
   .maps2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .mapcard{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 4px 16px rgba(19,32,58,.07)}
+  .mapcard{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 4px 16px rgba(3,58,112,.07)}
   .mapcard h3{background:var(--navy);color:#fff;font-size:16px;letter-spacing:.03em;padding:12px 16px;margin:0}
   .mapcard iframe{width:100%;height:300px;border:0;display:block}
   .mapcard .mtxt{padding:14px 16px;font-size:14px;color:var(--muted)}
@@ -115,7 +115,7 @@ CSS = r"""
   .citygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .citygrid a{display:block;background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:16px 18px;text-decoration:none;color:var(--ink)}
   .citygrid a:hover{border-color:var(--navy)}
-  .citygrid strong{display:block;font-family:'Oswald',sans-serif;font-size:18px;color:var(--navy);margin-bottom:4px}
+  .citygrid strong{display:block;font-family:'Poppins',sans-serif;font-size:18px;color:var(--navy);margin-bottom:4px}
   .citygrid span{font-size:13.5px;color:var(--muted)}
   .group{margin-bottom:30px}
   .group h3{font-size:19px;margin-bottom:6px}
@@ -124,7 +124,7 @@ CSS = r"""
   .countycards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   .countycard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:10px;padding:24px}
   .countycard h3{font-size:24px}
-  .countycard .phone{font-family:'Oswald',sans-serif;font-size:19px;margin-bottom:12px}
+  .countycard .phone{font-family:'Poppins',sans-serif;font-size:19px;margin-bottom:12px}
   .countycard .phone a{text-decoration:none;color:var(--orange-dark)}
   .countycard ul{list-style:none;columns:2;font-size:14.5px;margin-bottom:16px}
   .countycard li{margin-bottom:4px}

@@ -102,13 +102,13 @@ EXTRA_CSS = r"""
 .simple ul{margin:0 0 18px 20px}
 .simple li{margin-bottom:6px}
 @media (max-width:760px){
-  .hero{background:linear-gradient(100deg, rgba(19,32,58,.93) 0%, rgba(27,42,74,.86) 60%, rgba(27,42,74,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
+  .hero{background:linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 60%, rgba(4,82,157,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
 }
 .owner-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:end}
 section.block.owner{padding-bottom:0}
 .owner-grid img{width:100%;height:auto;display:block}
 .owner-grid > div{padding-bottom:56px}
-.owner .eyebrow{color:#E87722;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;margin:0 0 6px}
+.owner .eyebrow{color:#F37024;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;margin:0 0 6px}
 .owner h2{margin-top:0}
 .owner ul{margin:0 0 0 20px}
 .owner li{margin-bottom:6px}
@@ -195,19 +195,19 @@ section.block.owner{padding-bottom:0}
 
 /* ---------- service area map and town lists ---------- */
 .areagrid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:44px;align-items:start;margin-top:22px}
-.areamap-fig{position:sticky;top:100px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#F7F8FA;box-shadow:0 4px 16px rgba(19,32,58,.07)}
+.areamap-fig{position:sticky;top:100px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#F7F8FA;box-shadow:0 4px 16px rgba(3,58,112,.07)}
 .areamap{display:block;width:100%;height:auto}
 .areamap text{font-family:'Roboto',sans-serif}
 .areamap .m-town{font-size:12.5px;font-weight:500;fill:#2A3346}
-.areamap a .m-town{fill:#1B2A4A;font-weight:700}
-.areamap a:hover .m-town,.areamap a:focus .m-town{fill:#C9631A;text-decoration:underline}
+.areamap a .m-town{fill:#04529D;font-weight:700}
+.areamap a:hover .m-town,.areamap a:focus .m-town{fill:#C2500B;text-decoration:underline}
 .areamap .m-county{font-size:11px;font-weight:700;letter-spacing:.14em;fill:#7C879B}
 .areamap .m-water{font-size:11px;letter-spacing:.2em;fill:#8FA8C6}
-.areamap .m-office{font-size:12.5px;font-weight:700;fill:#1B2A4A}
+.areamap .m-office{font-size:12.5px;font-weight:700;fill:#04529D}
 .areamap-fig figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:10px 14px;font-size:13px;color:var(--muted);background:#fff;border-top:1px solid var(--line)}
 .k-office,.k-town{display:inline-block;border-radius:50%}
-.k-office{width:12px;height:12px;background:#1B2A4A;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #1B2A4A;margin:0 4px 0 3px}
-.k-town{width:10px;height:10px;background:#E87722;margin-left:12px}
+.k-office{width:12px;height:12px;background:#04529D;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #04529D;margin:0 4px 0 3px}
+.k-town{width:10px;height:10px;background:#F37024;margin-left:12px}
 .areagroup{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
 .areagroup:last-child{border-bottom:0;margin-bottom:0}
 .areagroup h3{font-size:24px;margin-bottom:6px}
