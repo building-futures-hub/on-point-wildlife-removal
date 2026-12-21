@@ -193,6 +193,9 @@ section.block.owner{padding-bottom:0}
 }
 @media(max-width:560px){.hm-hero-btns{grid-template-columns:1fr}.hm-hero-btns a,.hm-pill{font-size:17px}.hm-team strong{font-size:22px}.hm-team span{font-size:12px}}
 
+.citygrid .citycard{display:block;background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:16px 18px;color:var(--ink)}
+.countycards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.countycards.three{grid-template-columns:1fr}}
 /* ---------- service area map and town lists ---------- */
 .areagrid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:44px;align-items:start;margin-top:22px}
 .areamap-fig{position:sticky;top:100px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#F7F8FA;box-shadow:0 4px 16px rgba(3,58,112,.07)}

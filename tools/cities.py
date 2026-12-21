@@ -67,7 +67,7 @@ dict(
     "Indian Harbour Beach was founded in 1955 by W. Lansing Gleason and two partners, and unlike most Florida towns of that era it was professionally planned — curving streets, deliberate placement of commercial and recreational space, and a layout built around the water. The city grew up as housing for the space program, and today it's almost entirely residential, with most of its commerce along Eau Gallie Boulevard and A1A.",
     "<strong>The canals are wildlife corridors.</strong> The Grand Canal and the waterways off the Banana River give raccoons a protected route through the middle of the city. Docks, seawalls, boat lifts, and dense waterfront landscaping provide cover right up to the property line, and a raccoon that's comfortable at the seawall is a short climb from a screened enclosure or roof edge. On canal homes we pay close attention to roof returns, pool enclosure connections, and anywhere the roofline meets a lower structure.",
     "<strong>Bigger homes have more ways in.</strong> Lansing Island and the homes along the Grand Canal tend to be large, with multiple roof planes, tile roofs, dormers, and many roof penetrations. Every valley, return, and vent is a potential entry point, and on a complicated roofline it takes a careful inspection to find the one an animal is actually using. That's the work: finding every gap, not just the obvious one.",
-    "<strong>Gated and association properties.</strong> Lansing Island is a guard-gated community, and much of the oceanfront is mid-rise condominium property. We schedule around gate access and work with associations and property managers, and we can provide licensing and insurance documentation for vendor approval.",
+    "<strong>Gated and association properties.</strong> Lansing Island is a guard-gated community, and much of the oceanfront is mid-rise condominium property. We schedule around gate access and work with associations and property managers, and we can provide licensing documentation for vendor approval.",
   ],
   hoods=[
     ("Lansing Island", "Guard-gated island community between the Banana River and the Grand Canal — large homes, complex rooflines"),
@@ -81,7 +81,7 @@ dict(
           "For a plain-language rundown of what you might be hearing, see our <a href=\"https://onpointwildlife.com/attic-animal-removal/\">guide to animals in the attic</a>."]),
   faqs=[
     ("Do you serve all of Indian Harbour Beach?", "Yes. We cover the entire city, including Lansing Island, the Grand Canal neighborhoods, the oceanfront condos along A1A, the planned interior streets, and the Eau Gallie Boulevard corridor."),
-    ("Can you work in a gated community like Lansing Island?", "Yes. We schedule around gate access and coordinate with the homeowner or association. If a board or property manager needs proof of licensing and insurance before work starts, we provide it."),
+    ("Can you work in a gated community like Lansing Island?", "Yes. We schedule around gate access and coordinate with the homeowner or association. If a board or property manager needs proof of licensing before work starts, we provide it."),
     ("Why do canal-front homes get raccoons?", "The canals and seawalls work as travel routes. Raccoons move along the water's edge under docks and landscaping, and a home right on that route is the closest shelter. Once one finds a weak roof return or a gap where a pool enclosure meets the house, it can be in the attic quickly."),
     ("Do you work with condo associations?", "Yes. Problems in mid-rise buildings often involve shared roof structures, chases, or common areas, so we work with associations and managers as well as individual owners."),
     BAT_FAQ,
@@ -375,7 +375,7 @@ dict(
   faqs=[
     ("Do you serve the city of Cape Canaveral?", "Yes — the whole city, from the north end near Port Canaveral to the south end at Cocoa Beach, and from the oceanfront along A1A to the Banana River side."),
     ("My neighbor has rats. Will they come to my house?", "They can. In a city this compact, roof rats move between buildings easily. The best protection is having your own building inspected and every entry point sealed, so there's no way in even when there's activity next door."),
-    ("Do you work on condos and rental properties?", "Yes. We work with owners, associations, and property managers. In buildings with shared roofs or connected attic spaces, we trace the problem through every connected area, and we can provide licensing and insurance documentation for vendor approval."),
+    ("Do you work on condos and rental properties?", "Yes. We work with owners, associations, and property managers. In buildings with shared roofs or connected attic spaces, we trace the problem through every connected area, and we can provide licensing documentation for vendor approval."),
     ("Do you also serve Cocoa Beach and Merritt Island?", "Yes. Both are part of our <a href=\"https://onpointwildlife.com/service-area/brevard-county/\">Brevard County service area</a>."),
     BAT_FAQ,
     PRICING_FAQ,
@@ -514,3 +514,7 @@ dict(
   form=["Single-family home", "Canal or riverfront home", "Rental property", "Commercial"],
 ),
 ]
+
+# Melbourne, Palm Bay, Viera, Rockledge and Cocoa Beach (Dec 2026) live in cities_extra.py.
+from cities_extra import CITIES_EXTRA  # noqa: E402
+CITIES += CITIES_EXTRA

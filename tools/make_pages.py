@@ -19,7 +19,7 @@ BASE = "https://onpointwildlife.com"
 os.chdir(TOOLS)
 sys.path.insert(0, TOOLS)
 shutil.rmtree(GEN, ignore_errors=True)
-for b in ("build_cities.py", "build_hubs.py", "build_services.py"):
+for b in ("build_cities.py", "build_hubs.py", "build_irc.py", "build_services.py", "build_pages.py"):
     runpy.run_path(b, run_name="__main__")
 
 from tpl import CSS  # noqa: E402
