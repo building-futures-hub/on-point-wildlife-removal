@@ -45,3 +45,26 @@ The first-batch pages (Melbourne, Palm Bay, Viera, Rockledge, Cocoa Beach, Vero 
 4. LEAD_WEBHOOK_URL secret.
 5. GBP and BBB URLs into tools/tpl.py sameAs.
 6. /contact/ page (the only place the email address may appear) and /pricing/.
+
+# Ten new pages (Dec 21, 2026)
+
+Built: /about/, /contact/, /pricing/ and /attic-animal-removal/ (tools/build_pages.py); /service-area/indian-river-county/ (tools/build_irc.py, copy in tools/irc_content.py); Melbourne, Palm Bay, Viera, Rockledge and Cocoa Beach (tools/cities_extra.py). The build reports no links to missing pages.
+
+**Deploy change:** the Cloudflare build command is now `python3 tools/make_pages.py && node build.mjs`, so pages are regenerated from tools/ on every deploy. Edit tools/, not src/pages (src/pages in the repo can lag behind until someone runs make_pages.py locally).
+
+- /attic-animal-removal/ is a diagnostic guide (what the sounds and signs mean). /attic-wildlife-removal/ stays the service page, so the two don't compete.
+- About and Pricing copy is adapted from Jerry's WordPress About and Pricing pages. Left out on purpose: the insurance claim (unconfirmed in the brand profile), "cutting edge technology nobody else uses", trapping language, and the WordPress bat dates (April 15 to Aug 15; FWC says April 16 to August 14).
+- Removed "licensing and insurance documentation" from the Indian Harbour Beach and Cape Canaveral copy (insurance unconfirmed).
+- Indian River County city cards are plain text until Vero Beach, Sebastian and Fellsmere pages exist.
+
+## For Jerry to confirm
+
+- **Inspection fee:** the WordPress pricing page mentions an inspection fee credited toward the work. The new site says the inspection is free (Brian, Dec 2026). One of the two has to change.
+- **Hiring standards (About):** background, driving-record and drug checks, and every technician holds a Florida wildlife license. From the WordPress About page; confirm still current.
+- **Financing (Pricing FAQ):** 0% for up to 24 months, terms apply, from the home page banner.
+- **Melbourne:** 2020 population and "merger doubled the city" are from Wikipedia only; the coconut-palm northern-limit claim is from Wikipedia only; Wickham Park is a county park.
+- **Palm Bay:** quadrant descriptions for Southeast and Northwest are general; Turkey Creek Sanctuary and Fred Poppe Regional Park details are from Wikipedia only.
+- **Viera:** neighborhood names (Auburn Lakes, Bayhill, Grand Isle, Adelaide, Sonoma, Summer Lakes, Solerno) are from Wikipedia; confirm none are inside Suntree. Early-1940s ranch purchase is from viera.com only.
+- **Rockledge:** incorporation date conflicts between sources (August 6 or 7, 1887; the page uses August 7). The historic-home FAQ says we match materials and work around original details; confirm that's how Jerry handles them.
+- **Cocoa Beach:** "much of the city was built in the 1960s" is inferred from census growth; the 37 canals / about nine miles figure is from Wikipedia only; neighborhood labels are descriptive, not official names.
+- **Indian River County:** confirm service in Indian River Shores, Orchid and unincorporated areas; Gifford and Vero Lake Estates are named as unincorporated communities near groves (general statement); Fellsmere's 1911 incorporation is from Wikipedia only.
