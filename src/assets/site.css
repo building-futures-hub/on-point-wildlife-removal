@@ -30,7 +30,7 @@
     position:relative;color:#fff;padding:56px 0 60px;
     background:
       linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 45%, rgba(4,82,157,.62) 100%),
-      url('/images/team-fleet.jpg') center 35%/cover no-repeat;
+      url('/images/home/Gemini_Generated_Image_46cf3fd0b97ee097.jpeg') center 35%/cover no-repeat;
   }
   .hero .wrap{display:grid;grid-template-columns:1.15fr .95fr;gap:44px;align-items:start}
   .hero h1{color:#fff;font-size:38px;margin-bottom:6px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
@@ -90,7 +90,7 @@
   .faq details[open] summary::after{content:"–"}
   .faq .a{padding:0 18px 15px;font-size:15px;color:var(--muted)}
 
-  .cta-final{background:linear-gradient(100deg, rgba(3,58,112,.94), rgba(4,82,157,.88)),url('/images/team-fleet.jpg') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
+  .cta-final{background:linear-gradient(100deg, rgba(3,58,112,.94), rgba(4,82,157,.88)),url('/images/home/Gemini_Generated_Image_46cf3fd0b97ee097.jpeg') center 60%/cover no-repeat;color:#fff;text-align:center;padding:56px 20px}
   .cta-final h2{color:#fff;font-size:32px}
   .cta-final p{color:#D5DDEC;max-width:62ch;margin:0 auto 22px}
 
@@ -229,7 +229,7 @@
 .simple ul{margin:0 0 18px 20px}
 .simple li{margin-bottom:6px}
 @media (max-width:760px){
-  .hero{background:linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 60%, rgba(4,82,157,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
+  .hero{background:linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 60%, rgba(4,82,157,.75) 100%),url('/images/home/Gemini_Generated_Image_46cf3fd0b97ee097.jpeg') center 60%/cover no-repeat}
 }
 .owner-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:end}
 section.block.owner{padding-bottom:0}
