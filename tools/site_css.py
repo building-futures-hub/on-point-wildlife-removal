@@ -102,7 +102,7 @@ EXTRA_CSS = r"""
 .simple ul{margin:0 0 18px 20px}
 .simple li{margin-bottom:6px}
 @media (max-width:760px){
-  .hero{background:linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 60%, rgba(4,82,157,.75) 100%),url('/images/team-fleet-960.jpg') center 35%/cover no-repeat}
+  .hero{background:linear-gradient(100deg, rgba(3,58,112,.93) 0%, rgba(4,82,157,.86) 60%, rgba(4,82,157,.75) 100%),url('/images/home/Gemini_Generated_Image_46cf3fd0b97ee097.jpeg') center 60%/cover no-repeat}
 }
 .owner-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:end}
 section.block.owner{padding-bottom:0}
