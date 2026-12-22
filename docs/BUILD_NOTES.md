@@ -68,3 +68,13 @@ Built: /about/, /contact/, /pricing/ and /attic-animal-removal/ (tools/build_pag
 - **Rockledge:** incorporation date conflicts between sources (August 6 or 7, 1887; the page uses August 7). The historic-home FAQ says we match materials and work around original details; confirm that's how Jerry handles them.
 - **Cocoa Beach:** "much of the city was built in the 1960s" is inferred from census growth; the 37 canals / about nine miles figure is from Wikipedia only; neighborhood labels are descriptive, not official names.
 - **Indian River County:** confirm service in Indian River Shores, Orchid and unincorporated areas; Gifford and Vero Lake Estates are named as unincorporated communities near groves (general statement); Fellsmere's 1911 incorporation is from Wikipedia only.
+
+## Rat page graphics and "What we handle" (Dec 21, 2026)
+
+- Rat page: new "Roof Rat or Woodrat?" section with two illustrations (`src/images/rats/`), cropped from Brian's Gemini graphics. They're labeled as illustrations, not job photos.
+- About and Contact pages: "What We Handle, and What We Don't" section, built as text (`handle_section()` in `tools/build_pages.py`).
+- Images can now be moved without manual uploads: upload to Drive, share by link, fetch `lh3.googleusercontent.com/d/<id>=d` from a workers.dev tab, and postMessage it to the GitHub upload tab. GitHub's CSP blocks fetching Drive directly. Trash the Drive copies afterwards.
+
+For Jerry to confirm:
+- The "don't handle" list: snakes, birds, skunks, alligators, black bears, general pest control (from his WordPress pricing page, minus iguanas).
+- The woodrat wording: native eastern woodrat near woods and palmetto scrub, mostly in sheds and outbuildings. Is this something he sees on the Space Coast?
