@@ -53,6 +53,26 @@ def build(s):
   </div>
 </section>
 ''')
+    if s.get("compare"):
+        c = s["compare"]
+        alt = " alt" if len(s["sections"]) % 2 else ""
+        cards = "\n".join(
+            f'''      <figure class="ratcard">
+        <img src="{src}" width="{w}" height="{h}" alt="{a}" loading="lazy">
+        <figcaption>{cap}</figcaption>
+      </figure>''' for src, w, h, a, cap in c["cards"])
+        sections.append(f'''
+<section class="block{alt}" id="rat-or-woodrat">
+  <div class="wrap">
+    <h2>{c["h2"]}</h2>
+    <p class="lede">{c["intro"]}</p>
+    <div class="ratcompare">
+{cards}
+    </div>
+    <p>{c["outro"]}</p>
+  </div>
+</section>
+''')
     related = "\n".join(f'      <a href="{BASE}/{sl}/">{t}</a>' for sl, t in RELATED[s["kind"]])
 
     page = head(s["title"], s["meta"], url, f"  ON POINT WILDLIFE: SERVICE PAGE {s['slug']}", schema)

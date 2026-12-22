@@ -196,6 +196,22 @@ section.block.owner{padding-bottom:0}
 .citygrid .citycard{display:block;background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:16px 18px;color:var(--ink)}
 .countycards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.countycards.three{grid-template-columns:1fr}}
+.handle{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:20px 0 16px}
+.handle-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 26px}
+.handle-card.yes{border-top:5px solid #04529D}
+.handle-card.no{border-top:5px solid var(--orange)}
+.handle-card h3{font-size:22px;margin-bottom:10px}
+.handle-card ul{list-style:none;margin:0;padding:0}
+.handle-card li{padding:9px 0 9px 32px;border-bottom:1px solid var(--line);position:relative;font-size:17px}
+.handle-card li:last-child{border-bottom:0}
+.handle-card.yes li:before{content:"\2713";position:absolute;left:4px;color:#04529D;font-weight:700}
+.handle-card.no li:before{content:"\2715";position:absolute;left:4px;color:var(--orange);font-weight:700}
+.handle-note{font-size:17px}
+.ratcompare{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:20px 0}
+.ratcard{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ratcard img{display:block;width:100%;height:auto}
+.ratcard figcaption{padding:16px 20px;font-size:16px;line-height:1.55}
+@media(max-width:800px){.handle,.ratcompare{grid-template-columns:1fr}}
 /* ---------- service area map and town lists ---------- */
 .areagrid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:44px;align-items:start;margin-top:22px}
 .areamap-fig{position:sticky;top:100px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#F7F8FA;box-shadow:0 4px 16px rgba(3,58,112,.07)}

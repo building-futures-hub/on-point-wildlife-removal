@@ -59,6 +59,42 @@ def sections(rows):
     return "".join(out)
 
 
+# "What we handle / what we don't" (Dec 2026). The don't-handle list is from Jerry's
+# WordPress pricing page minus iguanas; Jerry to confirm before launch (BUILD_NOTES).
+HANDLE_YES = [("Raccoons", "/raccoon-removal/"), ("Squirrels", "/squirrel-removal/"),
+              ("Rats and mice in homes and buildings", "/rat-removal/"), ("Bats", "/bat-removal/"),
+              ("Attic restoration", "/attic-restoration/"), ("Exclusion and prevention", "/attic-wildlife-removal/")]
+HANDLE_NO = ["Snakes", "Birds", "Skunks", "Alligators", "Black bears", "General pest control"]
+
+
+def handle_section(alt=True):
+    yes = "\n".join(f'        <li><a href="{u}">{t}</a></li>' for t, u in HANDLE_YES)
+    no = "\n".join(f"        <li>{t}</li>" for t in HANDLE_NO)
+    cls = " alt" if alt else ""
+    return f'''
+<section class="block{cls}" id="what-we-handle">
+  <div class="wrap">
+    <h2>What We Handle, and What We Don't</h2>
+    <div class="handle">
+      <div class="handle-card yes">
+        <h3>We Handle</h3>
+        <ul>
+{yes}
+        </ul>
+      </div>
+      <div class="handle-card no">
+        <h3>We Don't Handle</h3>
+        <ul>
+{no}
+        </ul>
+      </div>
+    </div>
+    <p class="handle-note">Not sure what you have? Call <a href="tel:{TEL}">{PHONE}</a> and we'll help point you in the right direction.</p>
+  </div>
+</section>
+'''
+
+
 def callband(h2, text):
     # The closing call band without the "Meet Jerry" block (used where Jerry is already on the page).
     return f'''
@@ -133,6 +169,7 @@ def about():
               "Locally Owned in Melbourne, Florida Since 2015", answer, FORM)
     b += OWNER
     b += sections(rows)
+    b += handle_section()
     b += faq_section("About Us: Common Questions", faqs)
     b += callband("Call for a Free Inspection",
                   "Free, no-obligation inspection anywhere in Brevard or Indian River County. We'll identify the animal, show you the entry points, and put the plan and the warranty in writing.")
@@ -189,6 +226,7 @@ def contact():
   </div>
 </section>
 '''
+    b += handle_section()
     b += faq_section("Contact FAQs", faqs)
     b += maps("Find Us",
               "Our Office in Melbourne", OFFICE_Q,

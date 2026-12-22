@@ -47,6 +47,17 @@ dict(
       "Once the rats are out, we look at what they've left behind. Droppings, urine, and nesting material collect in attic insulation. If the contamination is significant, we remove and replace the insulation and sanitize the space ourselves. That work is covered on our <a href=\"/attic-restoration/\">attic restoration page</a>.",
     ]),
   ],
+  compare=dict(
+    h2="Roof Rat or Woodrat? How to Tell Them Apart",
+    intro="Most rats in Space Coast attics are roof rats. Homes near woods and palmetto scrub can also get Florida's native eastern woodrat, sometimes called a packrat. At a glance they look alike, but a few details give them away.",
+    cards=[
+      ("/images/rats/roof-rat.webp", 600, 577, "Illustration of a roof rat showing its pointed snout, large ears, slender body and long scaly tail",
+       "<strong>Roof rat.</strong> Slender and dark, with a pointed snout, large ears, and a long, scaly tail that's longer than its head and body. This is the rat we usually find in attics."),
+      ("/images/rats/eastern-woodrat.webp", 600, 585, "Illustration of an eastern woodrat showing its blunt snout, white belly and feet, and furry tail",
+       "<strong>Eastern woodrat.</strong> A rounder face with a blunt snout, a white belly and white feet, and a furry tail instead of a scaly one. Woodrats build large stick nests and collect shiny objects, and they're more often found in sheds and outbuildings near woods."),
+    ],
+    outro="Either way, the fix is the same: find where they're getting in, get them out, and seal it.",
+  ),
   faqs=[
     ("Are roof rats and Norway rats the same thing?",
      "No. Both live in Florida, but roof rats are the climbers and the ones usually found in attics. Norway rats are heavier and tend to burrow at ground level. The inspection tells us which one you have and where it's getting in."),
